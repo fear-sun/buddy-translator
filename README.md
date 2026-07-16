@@ -1,0 +1,2 @@
+# buddy-translator
+s
